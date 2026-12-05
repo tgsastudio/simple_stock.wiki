@@ -1,3 +1,5 @@
+# Stock TW - 極輕量化的台美股看盤軟體
+
 輕量化 Windows 看盤工具（台股／美股／匯率）。免登入、無廣告、不上傳個人資料。
 
 ![Stock TW 主視窗與個股詳情](https://raw.githubusercontent.com/tgsastudio/simple_stock/main/assets/showcase.png)
