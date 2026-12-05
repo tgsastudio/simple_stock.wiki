@@ -2,6 +2,8 @@
 
 輕量化 Windows 看盤工具（台股／美股／匯率）。免登入、無廣告、不上傳個人資料。
 
+[![下載最新版](https://img.shields.io/badge/%E4%B8%8B%E8%BC%89%E6%9C%80%E6%96%B0%E7%89%88-2563EB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/tgsastudio/simple_stock/releases/latest) [![問題回報](https://img.shields.io/badge/%E5%95%8F%E9%A1%8C%E5%9B%9E%E5%A0%B1-16A34A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgsastudio/simple_stock/issues)
+
 ![Stock TW 主視窗與個股詳情](https://raw.githubusercontent.com/tgsastudio/simple_stock/main/assets/showcase.png)
 
 | 項目 | 說明 |
