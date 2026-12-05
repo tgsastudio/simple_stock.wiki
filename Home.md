@@ -49,12 +49,6 @@ Get-FileHash .\StockTW-Setup-x64-v1.4.3.exe -Algorithm SHA256
 | [[介面與設定]] | 標題列按鈕、浮動模式、設定頁籤、省電 |
 | [[常見問題]] | 疑難排解 |
 
-## 資料與隱私
-
-- 設定與持股存於 `%APPDATA%\tgsastudio\simple_stock\config\config.dat`（可在「設定 → 關於」查看實際路徑）。
-- 以 Windows DPAPI 加密，檔案不含明文；備份同一台電腦可直接還原，**換電腦或換帳號無法解密**。
-- 僅對 TWSE、鉅亨網、Yahoo Finance 與 GitHub Releases 發出唯讀 HTTPS 請求，不上傳任何持股或個人資料。
-
 ## 問題回報
 
 - [GitHub Issues](https://github.com/tgsastudio/simple_stock/issues)
