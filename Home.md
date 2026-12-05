@@ -55,5 +55,5 @@ Get-FileHash .\StockTW-Setup-x64-v1.4.3.exe -Algorithm SHA256
 歡迎透過Issues回報問題或提供您寶貴的建議
 [GitHub Issues](https://github.com/tgsastudio/simple_stock/issues)
 
-![·](https://visitor-badge.laobi.icu/badge?page_id=tgsastudio.simple_stock.wiki&style=flat-square&label=&color=8b949e&labelColor=8b949e)
+<img src="https://visitor-badge.laobi.icu/badge?page_id=tgsastudio.simple_stock.wiki&style=flat-square&label=&color=eef1f4&labelColor=8b949e" height="14" alt="·">
 
