@@ -24,7 +24,7 @@
 **檔案驗證**：可與 `SHA256SUMS.txt` 比對
 
 ```powershell
-Get-FileHash .\StockTW-Setup-x64-v1.4.3.exe -Algorithm SHA256
+Get-FileHash .\StockTW-Setup-x64-v1.5.2.exe -Algorithm SHA256
 ```
 
 **升級**：直接執行新版安裝檔覆蓋，自選股、持股與設定都會保留。
